@@ -46,7 +46,8 @@ Check `../target/surefire-reports` if Maven reports failures.
 
 - Verification Date: _27 November 2026_
 - Java version: _Java 26.0.2.1_
-- Git commit SHA: _6772d2d3a37e87adc90a27688f1ccf989c5e8a3c_
+- Release verification reference: `v1.0.0`
+- Tested revision: _final release tag_
 - `mvn clean test`: _BUILD SUCCESS - 41 tests run, Failures: 0, Errors: 0, Skipped: 0_
 - `mvn clean package`: _BUILD SUCCESS - JAR file generated successfully_
 - Console manual checks: _10/10 passed.
